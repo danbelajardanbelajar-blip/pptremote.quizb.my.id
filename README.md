@@ -5,8 +5,8 @@ Official landing page and download hub for **PPT Remote** (Windows Server & Andr
 Live Website: [https://pptremote.quizb.my.id](https://pptremote.quizb.my.id)
 
 ## Downloads Available
-- **Windows PC**: `downloads/ppt_remote.exe` (Standalone Portable)
-- **Windows ZIP**: `downloads/ppt_remote_windows.zip`
+- **Windows PC (Installer)**: [GitHub Releases v1.0.5 (`PPT_Remote_Setup_1.0.5.exe`)](https://github.com/danbelajardanbelajar-blip/ppt_remote/releases/download/v1.0.5/PPT_Remote_Setup_1.0.5.exe)
+- **Windows ZIP (Portable)**: [GitHub Releases v1.0.5 (`PPT_Remote_Windows_Portable_1.0.5.zip`)](https://github.com/danbelajardanbelajar-blip/ppt_remote/releases/download/v1.0.5/PPT_Remote_Windows_Portable_1.0.5.zip)
 - **Android Client**: `downloads/ppt_remote.apk`
 
 ## Features
